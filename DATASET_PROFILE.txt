@@ -1,0 +1,7 @@
+Dataset Profile
+---------------
+Dataset: Spotify Tracks
+Records (excluding header): 114,000
+Columns: 21
+Sort/search key: popularity (integer)
+CSV file: data/spotify_tracks.csv
